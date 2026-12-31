@@ -1,7 +1,7 @@
 # 개발 지식 아카이브
 
 - [AI 기초 정리](https://github.com/kjisubit/dev-insight-notes/tree/main/AI%20%EA%B8%B0%EC%B4%88%20%EC%A0%95%EB%A6%AC)
-- [Architecture Pattern](https://apple-sushi-c42.notion.site/Architecture-Pattern-Mobile-Native-vs-Web-Front-442cef5d64dd8008b489ee275db614f6)
+- [Architecture Pattern (Mobile Native vs Web Front)](https://apple-sushi-c42.notion.site/Architecture-Pattern-Mobile-Native-vs-Web-Front-442cef5d64dd8008b489ee275db614f6)
 - [BLE 통신 기초](https://github.com/kjisubit/dev-insight-notes/tree/main/BLE%20%ED%86%B5%EC%8B%A0%20%EC%A0%95%EB%A6%AC)
 - [Channel & Bandwidth](https://apple-sushi-c42.notion.site/14acef5d64dd80489061e5a55e9d9d45)
 - [Context Switching](https://apple-sushi-c42.notion.site/Context-Switching-182cef5d64dd808aa088ce6d01de9836)
